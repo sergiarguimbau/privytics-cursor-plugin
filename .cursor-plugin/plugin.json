@@ -1,0 +1,32 @@
+{
+  "name": "privytics",
+  "displayName": "Privytics",
+  "version": "1.0.0",
+  "description": "Privacy-first web and product analytics in Cursor: see where your traffic comes from, understand how people use your product, add tracking to your app and build dashboards. No cookies.",
+  "author": {
+    "name": "Privytics",
+    "email": "hello@privytics.com"
+  },
+  "homepage": "https://privytics.com",
+  "repository": "https://github.com/sergiarguimbau/privytics-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "analytics",
+    "web analytics",
+    "product analytics",
+    "app analytics",
+    "traffic",
+    "visitors",
+    "conversions",
+    "user behavior",
+    "dashboards",
+    "event tracking",
+    "cookieless",
+    "privacy",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": ["privytics", "analytics", "mcp"],
+  "mcpServers": "./mcp.json"
+}

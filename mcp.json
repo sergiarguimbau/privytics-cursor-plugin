@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "privytics": {
+      "type": "http",
+      "url": "https://api.privytics.com/mcp"
+    }
+  }
+}
