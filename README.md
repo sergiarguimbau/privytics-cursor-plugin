@@ -60,7 +60,7 @@ Privytics logs which tool ran, for which
 account and project, when and with what result, never the request arguments or
 the data returned.
 
-- Documentation: <https://privytics.com/docs/claude>
+- Documentation: <https://privytics.com/docs/cursor>
 - Privacy policy: <https://privytics.com/privacy>
 - Terms: <https://privytics.com/terms>
 - Support: <hello@privytics.com>
