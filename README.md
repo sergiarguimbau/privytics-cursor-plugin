@@ -1,5 +1,7 @@
 # Privytics for Cursor
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/sergiarguimbau-privytics-cursor-plugin-x8u94z?v=b4ee66fd90adf545b462a71aac013aec&variant=verified)](https://m8ven.ai/mcp/sergiarguimbau-privytics-cursor-plugin-x8u94z?s=readme)
+
 [Privytics](https://privytics.com) is privacy-first web and product analytics,
 with your analytics data stored in the EU. It sets no cookies, so anonymous tracking generally needs no
 consent banner. This plugin connects Cursor to the Privytics MCP server, so you
