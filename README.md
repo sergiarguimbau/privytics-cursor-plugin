@@ -71,3 +71,5 @@ the data returned.
 
 MIT for the files in this repository. The Privytics service is covered by its
 own [terms](https://privytics.com/terms).
+
+[![MCP Badge](https://lobehub.com/badge/mcp/sergiarguimbau-privytics-cursor-plugin)](https://lobehub.com/mcp/sergiarguimbau-privytics-cursor-plugin)
